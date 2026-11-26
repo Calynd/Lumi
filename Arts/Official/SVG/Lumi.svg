@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="111.80116mm"
+   height="169.66293mm"
+   viewBox="0 0 111.80115 169.66293"
+   version="1.1"
+   id="svg5"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2">
+    <linearGradient
+       id="linearGradient1280">
+      <stop
+         style="stop-color:#ff00ff;stop-opacity:1;"
+         offset="0"
+         id="stop1276" />
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="1"
+         id="stop1278" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient1071">
+      <stop
+         style="stop-color:#000080;stop-opacity:1;"
+         offset="0"
+         id="stop1067" />
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="1"
+         id="stop1069" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient1063">
+      <stop
+         style="stop-color:#0000ff;stop-opacity:1;"
+         offset="0"
+         id="stop1059" />
+      <stop
+         style="stop-color:#000038;stop-opacity:1;"
+         offset="1"
+         id="stop1061" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient291">
+      <stop
+         style="stop-color:#b100b1;stop-opacity:1;"
+         offset="0"
+         id="stop287" />
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="1"
+         id="stop289" />
+    </linearGradient>
+    <linearGradient
+       xlink:href="#linearGradient291"
+       id="linearGradient293"
+       x1="-207.71172"
+       y1="110.619"
+       x2="150.46367"
+       y2="-77.336159"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.8297462,0,0,0.89720163,-12.631522,4.6338262)" />
+    <linearGradient
+       xlink:href="#linearGradient1063"
+       id="linearGradient1065"
+       x1="151.41605"
+       y1="200.58849"
+       x2="-20.609472"
+       y2="68.556274"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.72119026,0,0,1,25.45976,-19.694583)" />
+    <linearGradient
+       xlink:href="#linearGradient1071"
+       id="linearGradient1073"
+       x1="-62.32951"
+       y1="224.62718"
+       x2="-108.87544"
+       y2="65.993576"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.59004386,0,0,0.79619965,58.751463,37.682525)" />
+    <linearGradient
+       xlink:href="#linearGradient1071"
+       id="linearGradient1491"
+       gradientUnits="userSpaceOnUse"
+       x1="-62.32951"
+       y1="224.62718"
+       x2="-108.87544"
+       y2="65.993576"
+       gradientTransform="translate(102.85495,-11.548805)" />
+    <linearGradient
+       xlink:href="#linearGradient1071"
+       id="linearGradient1264"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.52914069,0,0,0.78522886,128.5175,86.900386)"
+       x1="-62.32951"
+       y1="224.62718"
+       x2="-108.87544"
+       y2="65.993576" />
+    <linearGradient
+       xlink:href="#linearGradient1071"
+       id="linearGradient1268"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.57511493,0,0,0.78286433,79.792326,73.466027)"
+       x1="-62.32951"
+       y1="224.62718"
+       x2="-108.87544"
+       y2="65.993576" />
+    <linearGradient
+       xlink:href="#linearGradient1071"
+       id="linearGradient1272"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.59004386,0,0,0.79619964,125.1048,69.810114)"
+       x1="-62.32951"
+       y1="224.62718"
+       x2="-108.87544"
+       y2="65.993576" />
+    <linearGradient
+       xlink:href="#linearGradient1280"
+       id="linearGradient1282"
+       x1="-218.47461"
+       y1="116.27755"
+       x2="94.971321"
+       y2="-19.294876"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g
+     id="layer1"
+     transform="translate(-51.983687,-72.987976)">
+    <ellipse
+       style="fill:url(#linearGradient1264);fill-opacity:1;stroke-width:0.215748"
+       id="ellipse1262"
+       cx="90.340523"
+       cy="255.09955"
+       rx="17.597376"
+       ry="28.513845"
+       transform="matrix(0.89930058,-0.43733108,0.18230278,0.98324244,0,0)" />
+    <ellipse
+       style="fill:url(#linearGradient1268);fill-opacity:1;stroke-width:0.224587"
+       id="ellipse1266"
+       cx="38.29834"
+       cy="241.15871"
+       rx="19.12632"
+       ry="28.42798"
+       transform="matrix(0.86877001,-0.49521578,0.26393815,0.96453961,0,0)" />
+    <ellipse
+       style="fill:url(#linearGradient1272);fill-opacity:1;stroke-width:0.229413"
+       id="ellipse1270"
+       cx="82.533699"
+       cy="240.35927"
+       rx="19.622805"
+       ry="28.912224"
+       transform="matrix(0.7265893,-0.68707204,0.35858079,0.9334987,0,0)" />
+    <ellipse
+       style="fill:url(#linearGradient1065);fill-opacity:1;stroke-width:0.224692"
+       id="path113"
+       ry="51.308262"
+       rx="45.355507"
+       cy="156.15829"
+       cx="107.60464" />
+    <ellipse
+       style="fill:url(#linearGradient1282);fill-opacity:1;stroke-width:0.250784"
+       id="path115"
+       cx="-136.64383"
+       cy="66.975601"
+       rx="39.832573"
+       ry="54.100277"
+       transform="matrix(-0.29908764,-0.95422565,0.96728941,-0.25367538,0,0)" />
+    <ellipse
+       style="fill:url(#linearGradient1073);fill-opacity:1;stroke-width:0.229413"
+       id="path117"
+       cx="16.180365"
+       cy="208.23167"
+       rx="19.622805"
+       ry="28.912224"
+       transform="matrix(0.7265893,-0.68707204,0.35858079,0.93349869,0,0)" />
+    <ellipse
+       style="fill:#000000;stroke-width:0.264583"
+       id="path1545"
+       cx="144.20509"
+       cy="94.893204"
+       rx="9.7927818"
+       ry="10.212319"
+       transform="rotate(15.423194)" />
+    <ellipse
+       style="fill:#000000;stroke-width:0.243988"
+       id="ellipse1549"
+       cx="167.64752"
+       cy="82.508202"
+       rx="9.0304928"
+       ry="9.4173737"
+       transform="rotate(15.423194)" />
+    <ellipse
+       style="fill:#ffffff;stroke-width:0.138743"
+       id="ellipse1551"
+       cx="144.46941"
+       cy="90.116119"
+       rx="6.4475541"
+       ry="4.2651186"
+       transform="rotate(15.423194)" />
+    <ellipse
+       style="fill:#ffffff;stroke-width:0.120726"
+       id="ellipse1553"
+       cx="167.49599"
+       cy="77.85231"
+       rx="5.8872113"
+       ry="3.5366828"
+       transform="rotate(15.423194)" />
+  </g>
+  <path
+     style="fill:#000000;stroke-width:0.264583"
+     d="m 70.690468,67.474295 c 9.023697,1.281103 12.017127,-4.725639 12.017127,-4.725639"
+     id="path244" />
+</svg>
